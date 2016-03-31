@@ -16,8 +16,10 @@ UICollectionView with layout calcuator
 
 #### component
 1. 弧形Navbar. 
+
 > 可以定义title,color,left/right button,下一步可能还要考虑searchbar
 的引入以及动画
+
 2. 瀑布流方式布局
 > 圆形Mask, 一个 doodle 的绘制, doodle之间的连线
 3. List页面刷新以及加载更多的方式.
