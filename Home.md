@@ -1,7 +1,7 @@
 ### Tech 
 #### architecture
-ReactNative 0.22 + LeanCloud 
-UICollectionView with layout calcuator
+    * ReactNative 0.22 + LeanCloud
+    * UICollectionView with layout calcuator
 
 #### Roadmap V1
 - [ ] 弧形Navbar. 
