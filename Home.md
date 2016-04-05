@@ -5,7 +5,7 @@
 
 #### Roadmap V1
 - [ ] 弧形Navbar. 
-    - [ ]  可以定义title,color,left/right button,
+    - [x]  可以定义title,color,left/right button,
     - [ ] 下一步可能还要考虑searchbar的引入以及动画
 - [ ] 瀑布流方式布局
     - [ ] 圆形Mask, 一个 doodle 的绘制, 
